@@ -1,0 +1,8 @@
+.DS_Store
+refs/
+.env
+.env.*
+.omc/
+.remember/
+.serena/
+*.log
